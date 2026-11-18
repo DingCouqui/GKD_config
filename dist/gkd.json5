@@ -1,7 +1,7 @@
 {
   "id": 233,
   "name": "DingCouqui-订阅",
-  "version": 7,
+  "version": 8,
   "author": "DingCouqui (base: gkd-kit/subscription v186)",
   "updateUrl": "https://raw.githubusercontent.com/DingCouqui/GKD_config/main/dist/gkd.json5",
   "supportUri": "https://github.com/DingCouqui/GKD_config",
@@ -8323,6 +8323,22 @@
             }
           ],
           "enable": true
+        },
+        {
+          "key": 13,
+          "name": "暂停广告",
+          "desc": "暂停视频时覆盖在播放器上的推广卡，点右上角关闭",
+          "enable": true,
+          "rules": [
+            {
+              "key": 0,
+              "name": "点关闭暂停页",
+              "matches": [
+                "[desc=\"关闭暂停页\"] < @[clickable=true]",
+                "@[desc=\"关闭暂停页\"]"
+              ]
+            }
+          ]
         }
       ]
     },
