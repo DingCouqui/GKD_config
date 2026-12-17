@@ -1,7 +1,7 @@
 {
   "id": 233,
   "name": "DingCouqui-订阅",
-  "version": 8,
+  "version": 9,
   "author": "DingCouqui (base: gkd-kit/subscription v186)",
   "updateUrl": "https://raw.githubusercontent.com/DingCouqui/GKD_config/main/dist/gkd.json5",
   "supportUri": "https://github.com/DingCouqui/GKD_config",
@@ -8309,16 +8309,9 @@
             },
             {
               "key": 1,
-              "name": "点与视频内容不相关",
+              "name": "点不想看该内容",
               "matches": [
-                "[text=\"与视频内容不相关\"]"
-              ]
-            },
-            {
-              "key": 2,
-              "name": "点不喜欢此商品",
-              "matches": [
-                "[text=\"不喜欢此商品\"]"
+                "[text=\"不想看该内容\"]"
               ]
             }
           ],
